@@ -17,24 +17,24 @@ Unlike traditional password generators, this extension always produces the same 
 
 ## Examples
 
-developer → d3v3l0p3r
-password → p@$$w0rd
-raNdom → r@Nd0m
+developer → d3v3l0p3r;
+password → p@$$w0rd;
+raNdom → r@Nd0m;
 
 ## Transformation Rules
 
 ### Leet Mapping
-a → @
-b → 8
-e → 3
-g → 9
-h → #
-i → !
-o → 0
-s → $
-t → 7
-x → %
-z → 2
+a → @;
+b → 8;
+e → 3;
+g → 9;
+h → #;
+i → !;
+o → 0;
+s → $;
+t → 7;
+x → %;
+z → 2;
 
 ## Project Structure
 
