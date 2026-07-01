@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Leet Password Generator",
+  "version": "1.0.0",
+  "description": "Convert words into leet-style passwords",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "clipboardWrite"
+  ]
+}

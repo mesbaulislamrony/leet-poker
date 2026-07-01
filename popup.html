@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>LeetForge</title>
+
+        <!-- Google Material Symbols -->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+        <link rel="stylesheet" href="css/popup.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <span class="material-symbols-outlined logo"> password </span>
+                <h2>LeetForge</h2>
+            </div>
+
+            <!-- Input -->
+            <div class="input-wrapper">
+                <input id="word" type="text" placeholder="Type your word..." />
+            </div>
+
+            <!-- Result -->
+            <div class="input-wrapper">
+                <input id="result" type="text" readonly placeholder="Generated password" />
+                <button id="copyBtn" class="icon-btn" title="Copy Password">
+                    <span class="material-symbols-outlined"> content_copy </span>
+                </button>
+            </div>
+        </div>
+
+        <script type="module" src="js/popup.js"></script>
+    </body>
+</html>
