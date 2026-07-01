@@ -8,7 +8,6 @@ Unlike traditional password generators, this extension always produces the same 
 
 * Deterministic password transformation
 * Leet character substitution
-* Pattern-based uppercase conversion
 * Instant transformation while typing
 * One-click clipboard copy
 * Fully offline
@@ -18,51 +17,24 @@ Unlike traditional password generators, this extension always produces the same 
 
 ## Examples
 
-developer → D3v3l0P3R
-
-password → P@$$w0RD
-
-random → R@ND0M
-
-programmer → PR09R@MM3R
+developer → d3v3l0p3r
+password → p@$$w0rd
+raNdom → r@Nd0m
 
 ## Transformation Rules
 
 ### Leet Mapping
-
 a → @
-
 b → 8
-
 e → 3
-
 g → 9
-
 h → #
-
 i → !
-
 o → 0
-
 s → $
-
 t → 7
-
 x → %
-
 z → 2
-
-### Uppercase Pattern
-
-The following letters are automatically transformed to uppercase:
-
-D, M, N, P, R
-
-Example:
-
-developer → D3v3l0P3R
-
-random → R@ND0M
 
 ## Project Structure
 
@@ -75,6 +47,8 @@ js/
 ├── config.js
 ├── popup.js
 ├── transformer.js
+popup.html
+manifest.json
 ```
 
 ## Installation
@@ -88,7 +62,6 @@ js/
 ## Privacy
 
 All transformations are performed locally in the browser.
-
 No data is collected, stored, or transmitted.
 
 ## Author
