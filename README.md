@@ -75,7 +75,6 @@ js/
 ├── config.js
 ├── popup.js
 ├── transformer.js
-└── word-generator.js
 ```
 
 ## Installation
